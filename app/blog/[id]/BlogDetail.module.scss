@@ -1,0 +1,111 @@
+// app/blog/[id]/BlogDetail.module.scss
+.main {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.publishedAt {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #eee;
+}
+
+.post {
+  & > h1 {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 40px 0 20px;
+    background-color: #eee;
+    padding: 10px 20px;
+    border-radius: 5px;
+  }
+
+  & > h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  & > h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 30px 0 12px;
+  }
+
+  & > p {
+    line-height: 1.8;
+    letter-spacing: 0.2px;
+    margin: 16px 0;
+  }
+
+  & > ul {
+    list-style-type: disc;
+    list-style-position: inside;
+    margin: 20px 0;
+    
+    li {
+      line-height: 1.8;
+      margin: 8px 0;
+    }
+  }
+
+  & > ol {
+    list-style-type: decimal;
+    list-style-position: inside;
+    margin: 20px 0;
+    
+    li {
+      line-height: 1.8;
+      margin: 8px 0;
+    }
+  }
+
+  & > blockquote {
+    border-left: 4px solid #ddd;
+    padding-left: 20px;
+    margin: 20px 0;
+    color: #666;
+    font-style: italic;
+  }
+
+  & > pre {
+    background-color: #f4f4f4;
+    border-radius: 4px;
+    padding: 16px;
+    overflow-x: auto;
+    margin: 20px 0;
+    
+    code {
+      font-family: 'Courier New', monospace;
+      font-size: 14px;
+    }
+  }
+
+  & > code {
+    background-color: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+  }
+}
